@@ -1,9 +1,6 @@
-
-
 export default function Footer() {
-
   return (
-    <footer className="bg-cyan-900 px-6 py-8 text-white">
+    <footer className="bg-[#080D1B] px-6 py-8 text-white border-t border-cyan-400/10">
       <div className="mx-auto w-[80vw] lg:w-[70vw]">
         <div className="flex flex-col items-center gap-5">
           <div className="text-center">

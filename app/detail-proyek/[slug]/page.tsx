@@ -33,14 +33,8 @@ export default function Detail({
   params: Promise<{ slug: string }>;
 }) {
   return (
-    <main className="mx-auto min-h-screen w-[80vw] space-y-4 py-10 pt-14 md:w-[70vw] md:pt-30">
-      <Link
-        href="/#projek"
-        className="inline-flex items-center gap-2 text-slate-600 transition hover:text-cyan-600"
-      >
-        <BiLeftArrow size={18} />
-        <span>Kembali</span>
-      </Link>
+    <main className="mx-auto min-h-screen w-full space-y-4 py-10 pt-14 md:pt-30  bg-linear-to-br from-[#080D1B] via-[#111C3B] to-[#123B55]">
+
 
       <Suspense fallback={<p>Memuat detail proyek...</p>}>
         <DetailContent params={params} />

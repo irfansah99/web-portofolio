@@ -3,10 +3,10 @@ import Link from "next/link";
 
 export default function Projek() {
   return (
-    <div className="mx-auto  w-[80vw] lg:w-[70vw]">
+    <div className="mx-auto  w-[95vw] md:w-[80vw] lg:w-[70vw]">
       <div className="mb-12 text-center">
         <h1 className="text-3xl font-bold md:text-4xl">Proyek</h1>
-        <p className="mt-3 text-cyan-600/60">
+        <p className="mt-3 text-slate-300">
           Berikut adalah tiga proyek pilihan yang merepresentasikan pengalaman,
           keterampilan, dan kemampuan saya dalam merancang serta mengembangkan
           aplikasi berbasis web.
@@ -17,9 +17,9 @@ export default function Projek() {
         {Listproyek.map((item) => (
           <div
             key={item.id}
-            className="flex h-full flex-col overflow-hidden rounded-xl border border-white/20 bg-white/80 shadow-md"
+            className="flex h-full flex-col overflow-hidden rounded-xl border border-cyan-400/40 bg-white/10  shadow-[0_0_20px_rgba(34,211,238,0.35)]"
           >
-            <div className="h-80 w-full shrink-0 overflow-hidden">
+            <div className="max-h-80 w-full shrink-0 overflow-hidden">
               <img
                 src={item.image[0]}
                 alt={item.judul}
@@ -28,13 +28,13 @@ export default function Projek() {
             </div>
 
             <div className="flex flex-1 flex-col p-5">
-              <p className="mb-2 text-xs text-gray-500">{item.time}</p>
+              <p className="mb-2 text-xs text-gray-200">{item.time}</p>
 
-              <h2 className="mb-3 text-lg font-bold text-slate-800">
+              <h2 className="mb-3 text-lg font-bold text-slate-100">
                 {item.judul}
               </h2>
 
-              <p className="mb-4 line-clamp-3 text-sm leading-relaxed text-slate-600">
+              <p className="mb-4 line-clamp-3 text-sm leading-relaxed text-slate-200">
                 {item.deskripsi}
               </p>
 

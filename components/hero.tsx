@@ -16,13 +16,13 @@ export default function Hero() {
             src="/image/profil2.jpeg"
           />
         </div>
-        <p className=" text-base md:text-lg  text-cyan-500">
+        <p className=" text-base md:text-lg  text-slate-300">
           Berfokus pada pengembangan aplikasi web, mulai dari membangun
           antarmuka yang responsif hingga mengembangkan sistem backend yang
           fungsional.
         </p>
         <div className="flex flex-wrap items-center gap-2">
-          <span className="rounded-full bg-blue-100 px-3 py-1 text-xs  md:text-sm text-blue-500">
+          <span className="rounded-full border  bg-blue-100 px-3 py-1 text-xs  md:text-sm text-blue-500">
             Frontend Developer
           </span>
 
