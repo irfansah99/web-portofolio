@@ -28,7 +28,7 @@ import {
 } from "react-icons/si";
 export default function Tentang() {
   return (
-    <div className="mx-auto w-[95vw]  md:w-[80vw] lg:w-[70vw]">
+    <div className="mx-auto w-[90vw]  md:w-[80vw] lg:w-[70vw]">
       <div className="mb-12 text-center">
         <h1 className="text-3xl font-bold md:text-4xl">Tentang Saya</h1>
         <p className="mt-3 text-white/80">
