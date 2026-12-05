@@ -95,14 +95,14 @@ export default function Tentang() {
         </div>
       </div>
 
-      <div className="flex gap-4  justify-between mb-5 ">
-        <div className="rounded-xl  border border-cyan-400/40 bg-white/10 p-5 shadow-[0_0_20px_rgba(34,211,238,0.35)]  backdrop-blur-md w-full">
+      <div className="mb-5 flex w-full min-w-0 flex-col gap-3 md:flex-row md:gap-4">
+        <div className="min-w-0 flex-1 rounded-xl border border-cyan-400/40 bg-white/10 p-5 shadow-[0_0_20px_rgba(34,211,238,0.35)] backdrop-blur-md">
           <div className="mb-2 flex items-center gap-3">
-            <GraduationCap size={24} />
-            <h3 className="md:text-lg font-bold">Pendidikan</h3>
+            <GraduationCap size={24} className="shrink-0" />
+            <h3 className="font-bold md:text-lg">Pendidikan</h3>
           </div>
 
-          <p className=" font-semibold">Universitas Bina Sarana Informatika</p>
+          <p className="font-semibold">Universitas Bina Sarana Informatika</p>
           <p className="text-sm text-white/80">S1 Teknologi Informasi</p>
           <div className="mt-3 flex flex-wrap gap-4 text-sm">
             <span>Periode: 2022–2026</span>
@@ -110,13 +110,15 @@ export default function Tentang() {
           </div>
         </div>
 
-        <div className="rounded-xl  border border-cyan-400/40 bg-white/10 p-5 shadow-[0_0_20px_rgba(34,211,238,0.35)] backdrop-blur-md w-full">
-          <div className="mb-2 flex itboderems-center gap-3">
-            <BriefcaseBusiness size={24} />
-            <h3 className="md:text-lg font-bold">Pengalaman</h3>
+        <div className="min-w-0 flex-1 rounded-xl border border-cyan-400/40 bg-white/10 p-5 shadow-[0_0_20px_rgba(34,211,238,0.35)] backdrop-blur-md">
+          <div className="mb-2 flex items-center gap-3">
+            <BriefcaseBusiness size={24} className="shrink-0" />
+            <h3 className="font-bold md:text-lg">Pengalaman</h3>
           </div>
 
-          <p className="text-sm md:text-base font-semibold">Sudin Kominfotik Jakarta Timur</p>
+          <p className="text-sm font-semibold md:text-base">
+            Sudin Kominfotik Jakarta Timur
+          </p>
           <p className="text-sm text-white/80">
             Magang - September hingga November 2025
           </p>
