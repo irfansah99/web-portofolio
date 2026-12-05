@@ -47,9 +47,9 @@ export default function Projek() {
                     <div
                       key={tech}
                       title={tech}
-                      className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-600 transition hover:border-cyan-300 hover:text-cyan-600"
+                      className="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200  border-cyan-400/40 bg-white/10  shadow-[0_0_20px_rgba(34,211,238,0.35)] transition hover:border-cyan-300 hover:text-cyan-600"
                     >
-                      {Icon && <Icon size={20} />}
+                      {Icon && <Icon size={20} color="white" />}
                     </div>
                   );
                 })}

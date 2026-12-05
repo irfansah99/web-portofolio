@@ -99,10 +99,10 @@ export default function Tentang() {
         <div className="rounded-xl  border border-cyan-400/40 bg-white/10 p-5 shadow-[0_0_20px_rgba(34,211,238,0.35)]  backdrop-blur-md w-full">
           <div className="mb-2 flex items-center gap-3">
             <GraduationCap size={24} />
-            <h3 className="text-lg font-bold">Pendidikan</h3>
+            <h3 className="md:text-lg font-bold">Pendidikan</h3>
           </div>
 
-          <p className="font-semibold">Universitas Bina Sarana Informatika</p>
+          <p className=" font-semibold">Universitas Bina Sarana Informatika</p>
           <p className="text-sm text-white/80">S1 Teknologi Informasi</p>
           <div className="mt-3 flex flex-wrap gap-4 text-sm">
             <span>Periode: 2022–2026</span>
@@ -113,10 +113,10 @@ export default function Tentang() {
         <div className="rounded-xl  border border-cyan-400/40 bg-white/10 p-5 shadow-[0_0_20px_rgba(34,211,238,0.35)] backdrop-blur-md w-full">
           <div className="mb-2 flex itboderems-center gap-3">
             <BriefcaseBusiness size={24} />
-            <h3 className="text-lg font-bold">Pengalaman</h3>
+            <h3 className="md:text-lg font-bold">Pengalaman</h3>
           </div>
 
-          <p className="font-semibold">Sudin Kominfotik Jakarta Timur</p>
+          <p className="text-sm md:text-base font-semibold">Sudin Kominfotik Jakarta Timur</p>
           <p className="text-sm text-white/80">
             Magang - September hingga November 2025
           </p>
